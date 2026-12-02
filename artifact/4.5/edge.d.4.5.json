@@ -1,14 +1,14 @@
 [
     {
-        "Id": "sha256:7c015c96ee9c420541c551cbf31ed61a554ea047071b24874d455bab704b3a72",
+        "Id": "sha256:cb59b07851534d652dcdb9000396864159a32c7f6d125fd76aeab44a4e0e2ba1",
         "RepoTags": [
             "ghcr.io/abcdesktopio/edge.d:4.5"
         ],
         "RepoDigests": [
-            "ghcr.io/abcdesktopio/edge.d@sha256:7c015c96ee9c420541c551cbf31ed61a554ea047071b24874d455bab704b3a72"
+            "ghcr.io/abcdesktopio/edge.d@sha256:cb59b07851534d652dcdb9000396864159a32c7f6d125fd76aeab44a4e0e2ba1"
         ],
         "Comment": "buildkit.dockerfile.v0",
-        "Created": "2026-11-25T16:16:08.301822936Z",
+        "Created": "2026-12-02T10:25:04.173435703Z",
         "Config": {
             "User": "root",
             "Env": [
@@ -17,7 +17,7 @@
                 "TERM=linux",
                 "NODE_MAJOR=24",
                 "LANG=en_US.utf8",
-                "ARGS=--use-gl=angle --use-angle=gl-egl --ignore-gpu-blocklist --enable-gpu-rasterization --disable-dev-shm-usage",
+                "ARGS=--no-sandbox --use-gl=angle --use-angle=gl-egl --ignore-gpu-blocklist --enable-gpu-rasterization --disable-dev-shm-usage",
                 "APPNAME=edge",
                 "APP=/usr/bin/microsoft-edge-stable",
                 "NVIDIA_VISIBLE_DEVICES=all",
@@ -34,7 +34,7 @@
             ],
             "Labels": {
                 "oc.acl": "{\"permit\":[\"all\"]}",
-                "oc.args": "--use-gl=angle --use-angle=gl-egl --ignore-gpu-blocklist --enable-gpu-rasterization --disable-dev-shm-usage",
+                "oc.args": "--no-sandbox --use-gl=angle --use-angle=gl-egl --ignore-gpu-blocklist --enable-gpu-rasterization --disable-dev-shm-usage",
                 "oc.cat": "office",
                 "oc.comment": "Edge is not available for Arm Linux",
                 "oc.containerengine": "ephemeral_container",
@@ -59,7 +59,7 @@
         },
         "Architecture": "amd64",
         "Os": "linux",
-        "Size": 649227183,
+        "Size": 649458054,
         "RootFS": {
             "Type": "layers",
             "Layers": [
@@ -79,25 +79,25 @@
                 "sha256:4e6f2f05f8691c83b2dea99ebb1fa716398cb6068aba891422efa768c5053b7f",
                 "sha256:939faa76741b4f9283aa4275ffd902650a8c78eaaaab299a7fd57163b1f0494d",
                 "sha256:d829d1f83b6808abd28a75558b6fda01bad9bb3ed8ac09714cba2c495028874b",
-                "sha256:143cb58c88b3bdb3433d601627e2d7fadb9ec3f1cb8308bddab05df6fb7392f3",
-                "sha256:eaf807110da713da95b22e922bd455225b83977be18821f9b086d23d5f7a9cc5",
-                "sha256:7d644465675f2c3ab1c6c0c594135e9a6157c2d354c78cdd6f171366144753fb",
-                "sha256:1505ac26c8ae7d014b39b516fac56af2d0113aed691b47ddc89849d5e3ed90b8",
-                "sha256:22a733551ef757eea8866c202e854acbc8aa90db03e6b9cb457399a0ea0032a7",
-                "sha256:94851402d4022356e123c261152c48ddffe5eed331cfe15adcca08f4305e85a7",
-                "sha256:1ab5334a2793e49929c90780928d21dd1bdc485151def6304fb4aad5df639178",
-                "sha256:e17573c36feb33dd2b4a77b70d2fd6c0bf1d90168e262873f1b26c0927f62a02",
-                "sha256:c9b42965bb5b01ab6defbb83513d6db20fec80392ef5e8fe74af7acfee4b8c31",
-                "sha256:dcbcd787193092cce4b0bd5a58a632d3c57221e8f813fe96442d7f5411d36858",
-                "sha256:e67fe70350d6c68568fb5864a2b94e6430c7289bb59ec6c885cbf084de9f564d"
+                "sha256:5cc5ff3e44e46b340f968f1ef82c907ca1fae09e3f72faf42c3be00929f71177",
+                "sha256:3d558c7aa7ed877d0a982a7b1fb0d77673cde24d8c71690b042624c77ddc759a",
+                "sha256:f2dbbbb81b16878c6b6ca1a99d4fa10aa460d86b690ec0dd82ef09f7ca0e769e",
+                "sha256:85e26f9565bde2f2b406032f95a8861b7f8f116175219548ea9ad786f8621efd",
+                "sha256:409698ad3adfcbcd7f432f9e7b48f452f3178118add2e0a5f6f92a58a9b7401b",
+                "sha256:ffaf2c58535ddf4bf4d207a255e224cba792036ba410375b0f44ff2bae3a9596",
+                "sha256:64c3dc94eb39703bc720de563256530c217a9f71f626d52cd028016dc38b9837",
+                "sha256:581eb3dc6fb68b184bc26de6a4d49b7489487ab67576a97a977db30b91f02066",
+                "sha256:0fe4d3e5fc3de98224311d6da155b2b073c5f3bff11bec1c4892f2bd3c6d0549",
+                "sha256:c03bf782fcb2856d8fb43af124f94a5a36e3f00d17f5f6722740ff03b5abd9f4",
+                "sha256:e04e6a079258d702a75d40d16d3af7fa95beddd889898d7bce4bb026c34f284e"
             ]
         },
         "Metadata": {
-            "LastTagTime": "2026-11-25T16:18:54.061326023Z"
+            "LastTagTime": "2026-12-02T10:39:55.600897843Z"
         },
         "Descriptor": {
             "mediaType": "application/vnd.oci.image.index.v1+json",
-            "digest": "sha256:7c015c96ee9c420541c551cbf31ed61a554ea047071b24874d455bab704b3a72",
+            "digest": "sha256:cb59b07851534d652dcdb9000396864159a32c7f6d125fd76aeab44a4e0e2ba1",
             "size": 856
         },
         "Identity": {
